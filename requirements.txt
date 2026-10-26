@@ -1,0 +1,12 @@
+# Raspberry Pi 4B runtime dependencies
+# (picamera2 and RPi.GPIO are best installed via apt: python3-picamera2, python3-rpi.gpio)
+numpy
+opencv-python
+onnxruntime
+pymavlink
+RPi.GPIO
+pillow
+
+# Optional
+dronekit        # src/tools/motor_control.py
+ncnn            # src/inference/yolo_detection.py

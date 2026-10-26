@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dronepaddy_env/
+.ipynb_checkpoints/
+
+# Run outputs
+mission_*.csv
+flight_log_*.csv
+runs/
+best_ncnn_model/
+
+# Office lock files / OS junk
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.onnx binary
+*.pth binary
+*.pt binary
+*.zip binary
+*.pptx binary
+*.docx binary
+*.pdf binary
+*.png binary
